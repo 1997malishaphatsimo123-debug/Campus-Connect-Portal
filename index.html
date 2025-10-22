@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CampusConnect Portal</title>
+    <!-- Load Inter font and Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+    <style>
+        /* Custom styles and Inter font application */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f4f7f9;
+        }
+        /* Smooth scrolling for internal links */
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <!-- Header & Navigation -->
+    <header class="bg-indigo-700 shadow-lg sticky top-0 z-50">
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <div class="flex items-center">
+                    <a href="#home" class="flex-shrink-0 text-2xl font-bold text-white tracking-wide rounded-lg p-1 transition duration-150 ease-in-out hover:text-indigo-200">
+                        CampusConnect
+                    </a>
+                </div>
+                <!-- Desktop Navigation Links -->
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-4">
+                        <a href="#home" class="text-white hover:bg-indigo-600 px-3 py-2 rounded-md text-sm font-medium transition duration-150 ease-in-out">Dashboard</a>
+                        <a href="#services" class="text-white hover:bg-indigo-600 px-3 py-2 rounded-md text-sm font-medium transition duration-150 ease-in-out">Resources</a>
+                        <a href="#contact" class="text-white hover:bg-indigo-600 px-3 py-2 rounded-md text-sm font-medium transition duration-150 ease-in-out">Support</a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="max-w-7xl mx-auto py-6 sm:px-6 lg:px-8">
+
+        <!-- Home/Dashboard Section -->
+        <section id="home" class="hero bg-white p-8 md:p-12 rounded-xl shadow-2xl mb-12">
+            <div class="max-w-3xl mx-auto text-center">
+                <h1 class="text-4xl sm:text-5xl font-extrabold text-indigo-800 mb-4">
+                    Welcome Back, Student!
+                </h1>
+                <p class="text-xl text-gray-600 mb-8">
+                    Your hub for academics, campus news, and essential tools. Stay connected and organized.
+                </p>
+                <button id="get-started-button" class="bg-teal-500 hover:bg-teal-600 text-white font-semibold py-3 px-8 rounded-lg shadow-xl transform transition duration-300 ease-in-out hover:scale-105 focus:outline-none focus:ring-4 focus:ring-teal-300">
+                    View My Grades
+                </button>
+            </div>
+        </section>
+
+        <!-- Services/Quick Access Section -->
+        <section id="services" class="services py-8 mb-12">
+            <h2 class="text-3xl font-bold text-center text-gray-800 mb-10">Quick Access & Resources</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+                <!-- Card 1: Course Schedule -->
+                <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 border-t-4 border-indigo-500">
+                    <div class="flex items-center justify-between mb-3">
+                        <h3 class="text-xl font-semibold text-indigo-700">Course Schedule</h3>
+                        <svg class="w-6 h-6 text-indigo-500" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 9h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path></svg>
+                    </div>
+                    <p class="text-gray-600 mb-4">View your classes, meeting times, and locations instantly.</p>
+                    <a href="#" class="text-teal-500 font-medium hover:text-teal-600 transition duration-150">Go to Calendar →</a>
+                </div>
+
+                <!-- Card 2: Financial Aid Status -->
+                <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 border-t-4 border-teal-500">
+                    <div class="flex items-center justify-between mb-3">
+                        <h3 class="text-xl font-semibold text-teal-700">Financial Aid Status</h3>
+                        <svg class="w-6 h-6 text-teal-500" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 9V7a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2m2 4h10a2 2 0 002-2v-6a2 2 0 00-2-2H9a2 2 0 00-2 2v6a2 2 0 002 2zm7-5a2 2 0 11-4 0 2 2 0 014 0z"></path></svg>
+                    </div>
+                    <p class="text-gray-600 mb-4">Check on your scholarships, grants, and disbursement dates.</p>
+                    <a href="#" class="text-indigo-500 font-medium hover:text-indigo-600 transition duration-150">Check Status →</a>
+                </div>
+
+                <!-- Card 3: Library Resources -->
+                <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 border-t-4 border-yellow-500">
+                    <div class="flex items-center justify-between mb-3">
+                        <h3 class="text-xl font-semibold text-yellow-700">Library Resources</h3>
+                        <svg class="w-6 h-6 text-yellow-500" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.207 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.793 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.793 5 16.5 5s3.332.477 4.5 1.253v13C19.832 18.477 18.207 18 16.5 18s-3.332.477-4.5 1.253"></path></svg>
+                    </div>
+                    <p class="text-gray-600 mb-4">Access databases, reserve study rooms, and check book availability.</p>
+                    <a href="#" class="text-teal-500 font-medium hover:text-teal-600 transition duration-150">Visit Library Site →</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact/Feedback Section -->
+        <section id="contact" class="contact bg-white p-8 md:p-12 rounded-xl shadow-2xl">
+            <h2 class="text-3xl font-bold text-center text-gray-800 mb-8">Need Support? Send a Ticket</h2>
+            <form id="support-form" class="max-w-xl mx-auto">
+                <div class="mb-4">
+                    <label for="name" class="block text-sm font-medium text-gray-700 mb-1">Your Full Name (Required)</label>
+                    <input type="text" id="name" name="name" required class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-indigo-500 focus:border-indigo-500 transition duration-150">
+                </div>
+                <div class="mb-4">
+                    <label for="email" class="block text-sm font-medium text-gray-700 mb-1">Campus Email (Required)</label>
+                    <input type="email" id="email" name="email" required class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-indigo-500 focus:border-indigo-500 transition duration-150">
+                </div>
+                <div class="mb-6">
+                    <label for="message" class="block text-sm font-medium text-gray-700 mb-1">Issue Description (Required)</label>
+                    <textarea id="message" name="message" rows="4" required class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-indigo-500 focus:border-indigo-500 transition duration-150"></textarea>
+                </div>
+                <button type="submit" class="w-full bg-indigo-600 hover:bg-indigo-700 text-white font-semibold py-3 rounded-lg shadow-md transform transition duration-300 ease-in-out hover:scale-[1.01] focus:outline-none focus:ring-4 focus:ring-indigo-300">
+                    Submit Support Ticket
+                </button>
+            </form>
+            <!-- In-page message box for feedback -->
+            <div id="feedback-message" class="mt-6 p-4 text-center bg-green-100 text-green-700 border border-green-300 rounded-lg hidden transition duration-300 ease-in-out">
+                <!-- Message will be inserted here by JavaScript -->
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-indigo-800 mt-12 py-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-gray-300">
+            <p>&copy; 2025 CampusConnect University Portal. All rights reserved. | <a href="#" class="hover:text-white">Privacy Policy</a></p>
+        </div>
+    </footer>
+
+    <script>
+        // Get the form elements
+        const form = document.getElementById('support-form');
+        const nameInput = document.getElementById('name');
+        const emailInput = document.getElementById('email');
+        const messageInput = document.getElementById('message');
+        const getStartedButton = document.getElementById('get-started-button'); // Corrected ID usage
+        const feedbackMessage = document.getElementById('feedback-message');
+
+        // Function to display feedback message
+        function showFeedback(message, isError = false) {
+            feedbackMessage.textContent = message;
+            feedbackMessage.classList.remove('hidden', 'bg-green-100', 'text-green-700', 'border-green-300', 'bg-red-100', 'text-red-700', 'border-red-300');
+            
+            if (isError) {
+                feedbackMessage.classList.add('bg-red-100', 'text-red-700', 'border-red-300');
+            } else {
+                feedbackMessage.classList.add('bg-green-100', 'text-green-700', 'border-green-300');
+            }
+
+            // Hide message after 5 seconds
+            setTimeout(() => {
+                feedbackMessage.classList.add('hidden');
+            }, 5000);
+        }
+
+        // Add event listener to form submission
+        form.addEventListener('submit', (e) => {
+            // Prevent default form submission
+            e.preventDefault();
+
+            // Get the input values
+            const name = nameInput.value.trim();
+            const email = emailInput.value.trim();
+            const message = messageInput.value.trim();
+
+            // Simple validation
+            if (name === '' || email === '' || message === '') {
+                showFeedback('Please fill out all required fields.', true);
+                return;
+            } 
+            
+            if (!email.includes('@')) {
+                 showFeedback('Please enter a valid campus email address.', true);
+                 return;
+            }
+
+            // Form is valid, show in-page success message
+            showFeedback(`Thanks for submitting your ticket, ${name}! We'll follow up with your issue shortly.`);
+            
+            // Log for demonstration
+            console.log('Form submitted:', { name, email, message });
+
+            // Reset form fields
+            form.reset();
+        });
+
+        // Add event listener to the "View My Grades" button
+        getStartedButton.addEventListener('click', () => {
+            // Show a mock action message
+            showFeedback('Action: Redirecting to the Mock Grades page... (Functionality for real-time data would be added here).');
+            // Scroll to the Resources section to show available features
+            document.getElementById('services').scrollIntoView({ behavior: 'smooth' });
+        });
+    </script>
+</body>
+</html>
